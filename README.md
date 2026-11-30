@@ -26,7 +26,7 @@ J'ai développé plusieurs extensions pour l'enrichir. La plupart sont publiées
 **Citation de la semaine, mise à jour chaque lundi avec GitHub Actions 💁‍♂️**
 
 <!-- START_QUOTE_SECTION -->
-> « L’acte le plus sublime, c’est de placer un autre avant soi. »
+> « Les tigres de la colère sont plus sages que les chevaux du savoir. »
 >
 > **William Blake**, *Le Mariage du Ciel et de l'Enfer*
 <!-- END_QUOTE_SECTION -->
