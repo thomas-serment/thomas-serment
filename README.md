@@ -26,9 +26,9 @@ J'ai développé plusieurs extensions pour l'enrichir. La plupart sont publiées
 **Citation de la semaine, mise à jour chaque lundi avec GitHub Actions 💁‍♂️**
 
 <!-- START_QUOTE_SECTION -->
-> « Le meilleur vin, c’est le plus vieux ; la meilleure eau, c’est la plus neuve. »
+> « On refuse de croire aux sottises des sages ; quelle atteinte aux droits de l'homme ! »
 >
-> **William Blake**, *Le Mariage du Ciel et de l'Enfer*
+> **Friedrich Nietzsche**, *Par-delà le bien et le mal*
 <!-- END_QUOTE_SECTION -->
 
 <sub>Citations proposées par [citation.lecog.fr](https://citation.lecog.fr)</sub>
