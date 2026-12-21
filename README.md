@@ -26,9 +26,9 @@ J'ai développé plusieurs extensions pour l'enrichir. La plupart sont publiées
 **Citation de la semaine, mise à jour chaque lundi avec GitHub Actions 💁‍♂️**
 
 <!-- START_QUOTE_SECTION -->
-> « On refuse de croire aux sottises des sages ; quelle atteinte aux droits de l'homme ! »
+> « Pour créer une petite fleur, des siècles ont travaillé. »
 >
-> **Friedrich Nietzsche**, *Par-delà le bien et le mal*
+> **William Blake**, *Le Mariage du Ciel et de l'Enfer*
 <!-- END_QUOTE_SECTION -->
 
 <sub>Citations proposées par [citation.lecog.fr](https://citation.lecog.fr)</sub>
